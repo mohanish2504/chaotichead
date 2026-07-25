@@ -27,6 +27,6 @@ Obvious answers seems to be Starter. Analyse the price cliff hubspot has added t
 Free - doesn't have more seats and features
 Professional - Is roughly 100x of the Starter's price.
 
-We choose to go with starter which is roughly 500x costlier than Free plan
+We choose to go with starter as we don't have much option
 
 ![Screenshot from 2026-07-25 21-20-18.png](/img/user/files/Screenshot%20from%202026-07-25%2021-20-18.png)
