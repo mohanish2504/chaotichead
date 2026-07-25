@@ -13,7 +13,7 @@ Eventually we realised two things after 4 to 5 moths of app development:
 	- No one is doing marketing & sales
 	- We didn't talked to any user - not a single one.
 
-This was classic rookie mistake. Unless you are creating exceptionally new like ChatGPT & Claude you don't need to build first. 
+This was classic rookie mistake. Unless you are creating something exceptionally new like ChatGPT & Claude you don't need to build first. 
 
 
 
