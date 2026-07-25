@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/notes/demand-first-build-later/","tags":["startups"],"created":"2026-04-11T22:28:04.431+05:30","updated":"2026-04-11T23:15:10.811+05:30","dg-note-properties":{"tags":["startups"]}}
+{"dg-publish":true,"permalink":"/notes/demand-first-build-later/","tags":["startups"],"dg-note-properties":{"tags":["startups"]}}
 ---
 
 

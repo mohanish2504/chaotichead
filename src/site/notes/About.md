@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/about/","created":"2026-04-11T21:49:18.059+05:30","updated":"2026-04-11T22:11:06.177+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/about/","dg-note-properties":{}}
 ---
 
 ![1774712888157.png\|200](/img/user/files/1774712888157.png)
